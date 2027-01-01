@@ -785,4 +785,8 @@ C++
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/Harsh10172005/DSA/tree/master/0175-combine-two-tables) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Harsh10172005/DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
